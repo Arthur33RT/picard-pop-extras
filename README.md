@@ -8,17 +8,19 @@ from MusicBrainz URL relationships. It does not contact the Discogs or AllMusic
 APIs or write genres, styles, companies, format details, notes, or external
 service credits.
 
-## Download
-
-[Download the latest installable plugin ZIP](https://github.com/Arthur33RT/picard-pop-extras/releases/download/v0.1.0/picard_pop_extras.zip)
-
-Download `picard_pop_extras.zip`. Do not use GitHub's automatically generated
-"Source code" archives as Picard installation files.
-
 ## Installation
 
-Picard 3.x — Open Options → Plugins → Install Plugin → URL, paste the Pop Extras repository URL, and select v0.2.0. Enable MusicBrainz Pop Extras and review its settings.
-Picard 2.x — Download picard_pop_extras.zip from release v0.1.0 and install it through Options → Plugins.
+### Picard 3.x
+
+In Picard, open **Options → Plugins → Install Plugin → URL**.
+Enter `https://github.com/Arthur33RT/picard-pop-extras` and select `v0.2.0`.
+
+### Picard 2.x
+
+[Download the v0.1.0 plugin ZIP for Picard 2.x](https://github.com/Arthur33RT/picard-pop-extras/releases/download/v0.1.0/picard_pop_extras.zip).
+In Picard, open **Options → Plugins** and install `picard_pop_extras.zip`.
+Use the ZIP linked above. GitHub’s automatically generated “Source code”
+archives are for browsing or building the source.
 
 ## Documentation
 
@@ -26,9 +28,10 @@ Picard 2.x — Download picard_pop_extras.zip from release v0.1.0 and install it
 
 ## Compatibility
 
-| Plugin series | Picard | Plugin API |
-| --- | --- | --- |
-| 0.1.x | 2.x | 2.0 |
+| Pop Extras version | MusicBrainz Picard | Plugin API | Installation |
+| --- | --- | --- | --- |
+| `0.2.0` | 3.x | `3.0` | Install from the GitHub URL and select `v0.2.0` |
+| `0.1.0` | 2.x | `2.0` | Download `picard_pop_extras.zip` from release `v0.1.0` |
 
 ## Normal workflow
 
