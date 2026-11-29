@@ -17,11 +17,8 @@ Download `picard_pop_extras.zip`. Do not use GitHub's automatically generated
 
 ## Installation
 
-1. Download `picard_pop_extras.zip` from the latest release.
-2. In Picard, open **Options → Plugins**.
-3. Install the ZIP without extracting it.
-4. Restart Picard if prompted.
-5. Enable **MusicBrainz Pop Extras** and confirm the expected version is shown.
+Picard 3.x — Open Options → Plugins → Install Plugin → URL, paste the Pop Extras repository URL, and select v0.2.0. Enable MusicBrainz Pop Extras and review its settings.
+Picard 2.x — Download picard_pop_extras.zip from release v0.1.0 and install it through Options → Plugins.
 
 ## Documentation
 

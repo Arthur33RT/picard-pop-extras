@@ -1,7 +1,7 @@
 {
   "schema": "MusicBrainz Pop Extras Tagging Schema",
   "version": "1.0",
-  "plugin_version": "0.1.0",
+  "plugin_version": "0.2.0",
   "mapper_version": "0.1.1",
   "value_model": "Unicode scalar or repeatable list",
   "pop_extras_tags": [

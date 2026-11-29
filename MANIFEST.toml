@@ -1,0 +1,10 @@
+uuid = "34057302-3467-4ec8-8d34-9aa0f0bcb74a"
+name = "MusicBrainz Pop Extras"
+version = "0.2.0"
+description = "Retrieve detailed MusicBrainz recording and work relationships and write Pop Extras tags."
+api = ["3.0"]
+authors = ["MusicBrainz Pop Extras Project"]
+license = "GPL-2.0-or-later"
+license_url = "https://www.gnu.org/licenses/gpl-2.0.html"
+categories = ["metadata"]
+min_python_version = "3.11"
