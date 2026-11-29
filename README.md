@@ -10,7 +10,7 @@ service credits.
 
 ## Download
 
-[Download the latest installable plugin ZIP](../../releases/latest/download/picard_pop_extras.zip)
+[Download the latest installable plugin ZIP](https://github.com/Arthur33RT/picard-pop-extras/releases/download/v0.1.0/picard_pop_extras.zip)
 
 Download `picard_pop_extras.zip`. Do not use GitHub's automatically generated
 "Source code" archives as Picard installation files.
